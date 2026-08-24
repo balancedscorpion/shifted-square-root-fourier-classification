@@ -1,0 +1,40 @@
+name = "MeyerProblem"
+version = "0.1.0"
+defaultTargets = [
+  "MeyerProblem",
+  "MeyerProblemTests",
+  "MeyerProblemAppendix",
+  "MeyerProblemAppendixTests",
+  "Challenge",
+  "Solution",
+]
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti.git"
+rev = "36f8a7047e634cf083429450d7686be0daae7114"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "4fae4090fac768a5f28c40290d3b3b80a1365c1a"
+
+[[lean_lib]]
+name = "MeyerProblem"
+
+[[lean_lib]]
+name = "MeyerProblemTests"
+
+[[lean_lib]]
+name = "MeyerProblemAppendix"
+
+[[lean_lib]]
+name = "MeyerProblemAppendixTests"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

@@ -1,0 +1,51 @@
+import MeyerProblem.Appendix.CuspOne
+import Mathlib.Util.AssertNoSorry
+
+/-!
+# Cusp-one regression checks
+
+These checks keep the chart normalization, removable cusp-function construction, and exact
+leading-index API available to the valence argument without importing that argument itself.
+-/
+
+namespace MeyerProblem.Checks.AppendixCuspOne
+
+open MeyerProblem.Appendix
+
+#check sigmaOnePaper_smul
+#check LogR_cuspOneInversionArgument
+#check thetaCuspOnePaperScaledFun_eq
+#check thetaCuspOneScaledFun_translate_one
+#check thetaCuspOneMultiplier_eq_exp_exponent
+#check exists_thetaCuspOneScaledFun_bound_on_strip
+#check thetaCuspOneTwist_isZeroAtImInfty
+#check isBoundedAtImInfty_thetaCuspOnePeriodicPart
+#check analyticAt_cuspFunction_thetaCuspOnePeriodicPart
+#check hasSum_thetaCuspOneQExpansion
+#check thetaCuspOneQExpansion_ne_zero
+#check thetaCuspOneLeadingCoefficient_ne_zero
+#check thetaCuspOneQExpansion_coeff_eq_zero_of_lt
+#check thetaCuspOneQExpansion_order_eq
+#check thetaCuspOneOrder_nonneg
+#check thetaCuspOneOrder_eq
+
+assert_no_sorry MeyerProblem.Appendix.sigmaOnePaper_smul
+assert_no_sorry MeyerProblem.Appendix.LogR_cuspOneInversionArgument
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOnePaperScaledFun_eq
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneScaledFun_translate_one
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneMultiplier_eq_exp_exponent
+assert_no_sorry MeyerProblem.Appendix.exists_thetaCuspOneScaledFun_bound_on_strip
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneTwist_isZeroAtImInfty
+assert_no_sorry MeyerProblem.Appendix.isBoundedAtImInfty_thetaCuspOnePeriodicPart
+assert_no_sorry MeyerProblem.Appendix.analyticAt_cuspFunction_thetaCuspOnePeriodicPart
+assert_no_sorry MeyerProblem.Appendix.hasSum_thetaCuspOneQExpansion
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneQExpansion_ne_zero
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneLeadingCoefficient_ne_zero
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneQExpansion_coeff_eq_zero_of_lt
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneQExpansion_order_eq
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneOrder_nonneg
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneOrder_eq
+
+#lint-* only docBlame in MeyerProblem.Appendix
+
+end MeyerProblem.Checks.AppendixCuspOne

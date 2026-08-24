@@ -1,0 +1,65 @@
+import Mathlib.Util.AssertNoSorry
+import MeyerProblem.Appendix.ThetaHalfWeights
+
+/-!
+# Theta-boundary winding regression checks
+
+This check freezes the exact winding values for exterior, strict-interior, ordinary vertical,
+unit-circle, and elliptic boundary points of the completed six-piece theta contour.
+-/
+
+namespace MeyerProblem.Checks.AppendixThetaWinding
+
+open MeyerProblem.Appendix
+
+/-! ## Exterior and strict-interior weights -/
+
+#check windingNumber_thetaBoundary_eq_zero_of_mem_preconnected
+#check windingNumber_thetaBoundary_eq_zero_of_im_neg
+#check windingNumber_thetaBoundary_eq_zero_of_one_lt_re
+#check windingNumber_thetaBoundary_eq_zero_of_re_lt_neg_one
+#check windingNumber_thetaBoundary_eq_zero_of_lt_im
+#check windingNumber_thetaBoundary_eq_zero_of_norm_lt_one
+#check windingNumber_thetaBoundary_eq_one_of_strictInterior
+
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_eq_zero_of_mem_preconnected
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_eq_zero_of_im_neg
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_eq_zero_of_one_lt_re
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_eq_zero_of_re_lt_neg_one
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_eq_zero_of_lt_im
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_eq_zero_of_norm_lt_one
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_eq_one_of_strictInterior
+
+/-! ## Ordinary vertical-side half weights -/
+
+#check hasCauchyPVAt_thetaBoundary_rightVertical
+#check windingNumber_thetaBoundary_rightVertical
+#check hasCauchyPVAt_thetaBoundary_leftVertical
+#check windingNumber_thetaBoundary_leftVertical
+#check windingNumber_thetaBoundary_vertical
+
+assert_no_sorry MeyerProblem.Appendix.hasCauchyPVAt_thetaBoundary_rightVertical
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_rightVertical
+assert_no_sorry MeyerProblem.Appendix.hasCauchyPVAt_thetaBoundary_leftVertical
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_leftVertical
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_vertical
+
+/-! ## Unit-circle and elliptic half weights -/
+
+#check hasCauchyPVAt_thetaBoundary_unitArc
+#check windingNumber_thetaBoundary_unitArc
+#check windingNumber_thetaBoundary_unitArc_of_eq
+#check windingNumber_thetaBoundary_eq_half_of_norm_eq_one
+#check thetaBoundary_nine_halves
+#check windingNumber_thetaBoundary_I
+
+assert_no_sorry MeyerProblem.Appendix.hasCauchyPVAt_thetaBoundary_unitArc
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_unitArc
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_unitArc_of_eq
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_eq_half_of_norm_eq_one
+assert_no_sorry MeyerProblem.Appendix.thetaBoundary_nine_halves
+assert_no_sorry MeyerProblem.Appendix.windingNumber_thetaBoundary_I
+
+#lint-* only docBlame in MeyerProblem.Appendix
+
+end MeyerProblem.Checks.AppendixThetaWinding

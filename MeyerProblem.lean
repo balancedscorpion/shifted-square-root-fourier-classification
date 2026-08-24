@@ -1,0 +1,59 @@
+import MeyerProblem.Basic
+import MeyerProblem.Atomic.Data
+import MeyerProblem.Atomic.Bump
+import MeyerProblem.Atomic.LocalAction
+import MeyerProblem.Atomic.Radon
+import MeyerProblem.Atomic.RadonTempered
+import MeyerProblem.Atomic.SectorCoefficients
+import MeyerProblem.Atomic.Sectors
+import MeyerProblem.Atomic.ShiftedRoots
+import MeyerProblem.Atomic.ShiftedGrowth
+import MeyerProblem.Atomic.Support
+import MeyerProblem.Atomic.TemperedDistribution
+import MeyerProblem.Atomic.TemperedGrowth
+import MeyerProblem.Analytic.RightHalfPlanePower
+import MeyerProblem.Classification.Generators
+import MeyerProblem.Classification.Coordinates
+import MeyerProblem.Classification.Main
+import MeyerProblem.Classification.Radon
+import MeyerProblem.Classification.SectorTransfer
+import MeyerProblem.Classification.Thresholds
+import MeyerProblem.Eta.CanonicalLog
+import MeyerProblem.Eta.CuspConstants
+import MeyerProblem.Eta.Transformations
+import MeyerProblem.Eta.RealPowers
+import MeyerProblem.Eta.GeneralizedProduct
+import MeyerProblem.Eta.QExpansion
+import MeyerProblem.FourierNormalization
+import MeyerProblem.Gaussian.Fourier
+import MeyerProblem.Gaussian.Hermite
+import MeyerProblem.Gaussian.ParameterHolomorphy
+import MeyerProblem.Gaussian.Schwartz
+import MeyerProblem.Gaussian.Totality
+import MeyerProblem.LinearAlgebra.FourierOrderFour
+import MeyerProblem.Modular.CuspClassification
+import MeyerProblem.Modular.CuspHalf
+import MeyerProblem.Modular.CuspHalfExpansion
+import MeyerProblem.Modular.Cusps
+import MeyerProblem.Modular.EtaCoefficientGrowth
+import MeyerProblem.Modular.Gamma0Four
+import MeyerProblem.Modular.Matrices
+import MeyerProblem.Modular.RealWeightAutomorphy
+import MeyerProblem.Modular.Rigidity
+import MeyerProblem.Modular.WeightZeroHalfCusp
+import MeyerProblem.Modular.WeightZeroQuotient
+import MeyerProblem.Modular.WeightZeroCusps
+import MeyerProblem.PolynomialGrowth
+import MeyerProblem.Series.AutomorphicSeries
+import MeyerProblem.Series.BoundaryGrowth
+import MeyerProblem.Series.EtaProductExistence
+import MeyerProblem.Series.EtaProductSeries
+import MeyerProblem.Series.MeasureSeriesCorrespondence
+import MeyerProblem.Series.MeasureSeriesEquivalence
+import MeyerProblem.Series.ShiftedQSeries
+
+/-!
+# MeyerProblem
+
+Public import root for the formalisation of the shifted square-root classification.
+-/

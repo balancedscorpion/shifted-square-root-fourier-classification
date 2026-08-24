@@ -1,0 +1,106 @@
+import Mathlib.Util.AssertNoSorry
+import MeyerProblem.Appendix.ThetaBoundary
+
+/-!
+# Completed theta-boundary regression checks
+
+This check freezes the genuine six-piece contour, its geometric regularity and
+upper-half-plane contraction, its flexible zero-free truncation, and the complete finite
+data package supplied to Tau Ceti's generalized argument principle.
+-/
+
+namespace MeyerProblem.Checks.AppendixThetaBoundary
+
+open MeyerProblem.Appendix
+
+/-! ## Six-piece contour geometry -/
+
+#check thetaPaperCuspPoint
+#check thetaBoundarySegment1
+#check thetaBoundarySegment2
+#check thetaBoundarySegment3
+#check thetaBoundarySegment4
+#check thetaBoundarySegment5
+#check thetaBoundarySegment6
+#check thetaBoundary
+#check thetaBoundary_closed
+#check continuous_thetaBoundary
+#check thetaBoundaryCorners
+#check contDiffOn_thetaBoundary
+#check isPwC1ImmersionOn_thetaBoundary
+
+assert_no_sorry MeyerProblem.Appendix.thetaBoundary_closed
+assert_no_sorry MeyerProblem.Appendix.continuous_thetaBoundary
+assert_no_sorry MeyerProblem.Appendix.contDiffOn_thetaBoundary
+assert_no_sorry MeyerProblem.Appendix.isPwC1ImmersionOn_thetaBoundary
+
+/-! ## Upper-half-plane containment and null-homology -/
+
+#check thetaPaperCuspPoint_im_pos
+#check thetaBoundary_im_pos
+#check thetaBoundary_mem_upperHalfPlaneSet
+#check thetaBoundaryContractionSweep
+#check isCompact_thetaBoundaryContractionSweep
+#check thetaBoundary_mem_contractionSweep
+#check thetaBoundaryContractionSweep_subset_upperHalfPlaneSet
+#check isNullHomologous_thetaBoundary_of_contractionSweep_subset
+
+assert_no_sorry MeyerProblem.Appendix.thetaPaperCuspPoint_im_pos
+assert_no_sorry MeyerProblem.Appendix.thetaBoundary_im_pos
+assert_no_sorry MeyerProblem.Appendix.thetaBoundary_mem_upperHalfPlaneSet
+assert_no_sorry MeyerProblem.Appendix.isCompact_thetaBoundaryContractionSweep
+assert_no_sorry MeyerProblem.Appendix.thetaBoundary_mem_contractionSweep
+assert_no_sorry MeyerProblem.Appendix.thetaBoundaryContractionSweep_subset_upperHalfPlaneSet
+assert_no_sorry MeyerProblem.Appendix.isNullHomologous_thetaBoundary_of_contractionSweep_subset
+
+/-! ## Flexible zero-free truncation -/
+
+#check exists_B0_thetaPaperCuspPoint_ne_zero
+#check exists_B_thetaPaperCuspPoint_ne_zero
+#check thetaPaperCuspPoint_sub_two_ne_zero
+#check thetaBoundarySegment2_im
+#check exists_H0_thetaBoundarySegment2_ne_zero
+#check exists_B_H_thetaBoundary_cusp_ceiling_ne_zero
+#check exists_B_H_ge_thetaBoundary_cusp_ceiling_ne_zero
+
+assert_no_sorry MeyerProblem.Appendix.exists_B0_thetaPaperCuspPoint_ne_zero
+assert_no_sorry MeyerProblem.Appendix.exists_B_thetaPaperCuspPoint_ne_zero
+assert_no_sorry MeyerProblem.Appendix.thetaPaperCuspPoint_sub_two_ne_zero
+assert_no_sorry MeyerProblem.Appendix.exists_H0_thetaBoundarySegment2_ne_zero
+assert_no_sorry MeyerProblem.Appendix.exists_B_H_thetaBoundary_cusp_ceiling_ne_zero
+assert_no_sorry MeyerProblem.Appendix.exists_B_H_ge_thetaBoundary_cusp_ceiling_ne_zero
+
+/-! ## Tau Ceti argument-principle data -/
+
+#check thetaArgumentPrincipleOrder
+#check ThetaBoundaryArgumentPrincipleData
+#check ThetaBoundaryArgumentPrincipleData.B
+#check ThetaBoundaryArgumentPrincipleData.H
+#check ThetaBoundaryArgumentPrincipleData.U
+#check ThetaBoundaryArgumentPrincipleData.zeros
+#check ThetaBoundaryArgumentPrincipleData.isOpen_U
+#check ThetaBoundaryArgumentPrincipleData.U_subset_upperHalfPlaneSet
+#check ThetaBoundaryArgumentPrincipleData.boundary_mem_U
+#check ThetaBoundaryArgumentPrincipleData.immersion
+#check ThetaBoundaryArgumentPrincipleData.closed
+#check ThetaBoundaryArgumentPrincipleData.cuspLeft_ne_zero
+#check ThetaBoundaryArgumentPrincipleData.cuspRight_ne_zero
+#check ThetaBoundaryArgumentPrincipleData.ceiling_ne_zero
+#check ThetaBoundaryArgumentPrincipleData.nullHomologous
+#check ThetaBoundaryArgumentPrincipleData.base_not_mem
+#check ThetaBoundaryArgumentPrincipleData.zero_mem_of_mem_U
+#check ThetaBoundaryArgumentPrincipleData.closedInteriorZero_mem
+#check ThetaBoundaryArgumentPrincipleData.offZeros
+#check ThetaBoundaryArgumentPrincipleData.meromorphicAt
+#check ThetaBoundaryArgumentPrincipleData.order_eq
+#check ThetaBoundaryArgumentPrincipleData.zero_mem_of_windingNumber_ne_zero
+#check exists_thetaBoundaryArgumentPrincipleData_ge
+#check exists_thetaBoundaryArgumentPrincipleData
+
+assert_no_sorry MeyerProblem.Appendix.ThetaBoundaryArgumentPrincipleData.zero_mem_of_windingNumber_ne_zero
+assert_no_sorry MeyerProblem.Appendix.exists_thetaBoundaryArgumentPrincipleData_ge
+assert_no_sorry MeyerProblem.Appendix.exists_thetaBoundaryArgumentPrincipleData
+
+#lint-* only docBlame in MeyerProblem.Appendix
+
+end MeyerProblem.Checks.AppendixThetaBoundary

@@ -1,0 +1,39 @@
+import Mathlib.Util.AssertNoSorry
+import MeyerProblem.Appendix.ThetaPVAssembly
+
+/-!
+# Theta-boundary principal-value assembly regression checks
+
+This check freezes the synchronized excision machinery, vertical cancellation, and the exact
+geometric principal-value evaluation used on the argument-principle truncation.
+-/
+
+namespace MeyerProblem.Checks.AppendixThetaPVAssembly
+
+open MeyerProblem.Appendix
+
+/-! ## Synchronized excisions -/
+
+#check hasCauchyPVWith_thetaBoundary_logDeriv_of_eventually_eq
+#check hasCauchyPVWith_thetaBoundary_logDeriv_of_tendsto
+#check hasCauchyPV_thetaBoundary_logDeriv_of_eventually_eq
+#check intervalIntegral_excised_thetaBoundary_verticals_cancel
+
+assert_no_sorry MeyerProblem.Appendix.hasCauchyPVWith_thetaBoundary_logDeriv_of_eventually_eq
+assert_no_sorry MeyerProblem.Appendix.hasCauchyPVWith_thetaBoundary_logDeriv_of_tendsto
+assert_no_sorry MeyerProblem.Appendix.hasCauchyPV_thetaBoundary_logDeriv_of_eventually_eq
+assert_no_sorry MeyerProblem.Appendix.intervalIntegral_excised_thetaBoundary_verticals_cancel
+
+/-! ## Exact geometric value on argument-principle data -/
+
+#check exists_thetaBoundaryArgumentPrincipleData_hasCauchyPVWith_logDeriv_eq_orders_ge
+#check exists_thetaBoundaryArgumentPrincipleData_hasCauchyPVWith_logDeriv_eq_orders
+#check exists_thetaBoundaryArgumentPrincipleData_hasCauchyPV_logDeriv_eq_orders
+
+assert_no_sorry MeyerProblem.Appendix.exists_thetaBoundaryArgumentPrincipleData_hasCauchyPVWith_logDeriv_eq_orders_ge
+assert_no_sorry MeyerProblem.Appendix.exists_thetaBoundaryArgumentPrincipleData_hasCauchyPVWith_logDeriv_eq_orders
+assert_no_sorry MeyerProblem.Appendix.exists_thetaBoundaryArgumentPrincipleData_hasCauchyPV_logDeriv_eq_orders
+
+#lint-* only docBlame in MeyerProblem.Appendix
+
+end MeyerProblem.Checks.AppendixThetaPVAssembly

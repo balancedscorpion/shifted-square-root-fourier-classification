@@ -1,0 +1,59 @@
+import MeyerProblem
+import MeyerProblem.Checks.ApiBaseline
+import MeyerProblem.Checks.AutomorphicSeries
+import MeyerProblem.Checks.AtomicBump
+import MeyerProblem.Checks.AtomicData
+import MeyerProblem.Checks.AtomicLocalAction
+import MeyerProblem.Checks.AtomicRadon
+import MeyerProblem.Checks.AtomicRadonTempered
+import MeyerProblem.Checks.AtomicSectorCoefficients
+import MeyerProblem.Checks.AtomicSectors
+import MeyerProblem.Checks.AtomicSupport
+import MeyerProblem.Checks.AtomicTemperedDistribution
+import MeyerProblem.Checks.AtomicTemperedGrowth
+import MeyerProblem.Checks.FourierNormalization
+import MeyerProblem.Checks.FourierOrderFour
+import MeyerProblem.Checks.BoundaryGrowth
+import MeyerProblem.Checks.ClassificationGenerators
+import MeyerProblem.Checks.ClassificationCoordinates
+import MeyerProblem.Checks.ClassificationMain
+import MeyerProblem.Checks.ClassificationSectorTransfer
+import MeyerProblem.Checks.ClassificationThresholds
+import MeyerProblem.Checks.Eta
+import MeyerProblem.Checks.EtaCoefficientGrowth
+import MeyerProblem.Checks.EtaCuspConstants
+import MeyerProblem.Checks.EtaQExpansion
+import MeyerProblem.Checks.EtaProductExistence
+import MeyerProblem.Checks.EtaProductSeries
+import MeyerProblem.Checks.GaussianFourier
+import MeyerProblem.Checks.GaussianParameterHolomorphy
+import MeyerProblem.Checks.GaussianSchwartz
+import MeyerProblem.Checks.GaussianTotality
+import MeyerProblem.Checks.MeasureSeriesCorrespondence
+import MeyerProblem.Checks.MeasureSeriesEquivalence
+import MeyerProblem.Checks.ModularCuspClassification
+import MeyerProblem.Checks.ModularCuspHalf
+import MeyerProblem.Checks.ModularCuspHalfExpansion
+import MeyerProblem.Checks.ModularCusps
+import MeyerProblem.Checks.ModularGamma0Four
+import MeyerProblem.Checks.ModularMatrices
+import MeyerProblem.Checks.ModularRealWeightAutomorphy
+import MeyerProblem.Checks.ModularRigidity
+import MeyerProblem.Checks.ModularWeightZeroHalfCusp
+import MeyerProblem.Checks.ModularWeightZeroQuotient
+import MeyerProblem.Checks.ModularWeightZeroCusps
+import MeyerProblem.Checks.PolynomialGrowth
+import MeyerProblem.Checks.ProjectAxioms
+import MeyerProblem.Checks.ProjectAxiomReport
+import MeyerProblem.Checks.ProjectLint
+import MeyerProblem.Checks.RightHalfPlanePower
+import MeyerProblem.Checks.ShiftedRoots
+import MeyerProblem.Checks.ShiftedGrowth
+import MeyerProblem.Checks.ShiftedQSeries
+
+/-!
+# MeyerProblem regression tests
+
+This is the import root for executable and theorem-level regression checks. Test modules are added as
+the formalisation grows; building this target ensures they remain part of the canonical verification.
+-/

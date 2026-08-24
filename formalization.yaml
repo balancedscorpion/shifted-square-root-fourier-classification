@@ -1,0 +1,251 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/17b5cdfc99facc7e1dfe0a0daa546a8878fa6217/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Shifted square-root Fourier classification"
+  description: >-
+    A Lean 4 formalization of the complete four-sector classification of
+    tempered atomic Radon measures whose physical and Fourier supports lie in
+    the same shifted square-root set. The Palomar statements use the equivalent
+    polynomial-growth coefficient model and prove explicit generalized
+    eta-product generators together with the sharp 2/1/0 dimension formula.
+  authors:
+    - "Jamie Martin"
+    - "Li Shen"
+  responsible_maintainers:
+    - "Jamie Martin"
+  license: "MIT"
+  authorship_note: >-
+    Jamie Martin and Li Shen are the authors of both the manuscript and the
+    formalization. Jamie Martin is the responsible repository maintainer.
+    Automation and review roles are recorded below.
+
+classification:
+  arxiv:
+    - "math.CA"
+    - "math.NT"
+  msc2020:
+    - "42A38"
+    - "11F37"
+    - "52C23"
+
+sources:
+  - title: "Crystalline Measures on Shifted Square-Root Sets"
+    authors:
+      - "Jamie Martin"
+      - "Li Shen"
+    type: "paper"
+    location: >-
+      Theorem 1.1 and definitions (1)-(5); principal proof in Sections 2-7;
+      independent valence check in Appendix A
+    relationship: "formalizes"
+    author_endorsement: "participated"
+    note: >-
+      The authors supplied the unpublished manuscript when preparing this
+      formalization. The manuscript itself is not included in this repository,
+      and no arXiv identifier has yet been assigned. This is recorded candidly
+      rather than treated as a submission blocker; add the identifier in a
+      future version if one becomes available.
+  - title: "Measures with locally finite support and spectrum"
+    authors:
+      - "Y. F. Meyer"
+    id: "doi:10.1073/pnas.1600685113"
+    type: "paper"
+    location: "Proc. Natl. Acad. Sci. USA 113 (2016), 3152-3158"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Introduces the crystalline-measure setting."
+  - title: "Measures with locally finite support and spectrum"
+    authors:
+      - "Y. Meyer"
+    id: "doi:10.4171/RMI/962"
+    type: "paper"
+    location: "Section 6; Rev. Mat. Iberoam. 33 (2017), 1025-1036"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      States the broader geometric carrier problem and isolates the shifted
+      square-root family treated by the manuscript.
+  - title: "Concordance and the harmonic analysis of sequences"
+    authors:
+      - "A. P. Guinand"
+    id: "doi:10.1007/BF02559556"
+    type: "paper"
+    location: "Acta Math. 101 (1959), 235-271; odd theta-series construction"
+    relationship: "background"
+    author_endorsement: "n/a"
+  - title: "A classification of Fourier summation formulas and crystalline measures"
+    authors:
+      - "F. Gonçalves"
+    id: "arXiv:2312.11185v3"
+    type: "paper"
+    location: "Section 8.4.1"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Contains the relevant even level-four eta-product family; the present
+      result proves fixed-container exhaustiveness.
+  - title: "Measures, modular forms, and summation formulas of Poisson type"
+    authors:
+      - "C. Alfes"
+      - "P. Kiefer"
+      - "J. Mazáč"
+    id: "doi:10.1007/s00220-025-05313-6"
+    type: "paper"
+    location: "Theorem 1.4, Lemma 2.2, and Section 1.4"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Provides metaplectic context. The exact parity correspondence and Fourier
+      sign used here are proved directly in the repository.
+  - title: "A complete classification of Fourier summation formulas on the real line"
+    authors:
+      - "F. Gonçalves"
+      - "G. Vedana"
+    id: "arXiv:2504.02741v1"
+    type: "paper"
+    location: "Theorem 1"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Gives a broad parametrization; the present theorem computes the exact
+      fixed-container sectors and dimensions.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    For 0 < theta < 1, the project proves the +1 and -i Fourier eigenmeasure
+    lines with sharp inclusive thresholds 1/8 and 3/8, vanishing of the -1 and
+    +i sectors, explicit generalized eta-product coefficients, and the 2/1/0
+    dimension law for the full admissible space. It connects coefficient data
+    to locally finite tempered atomic Radon measures. It does not classify
+    theta = 0, arbitrary locally finite carriers, distinct physical and spectral
+    shifts, or higher-level analogues.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Quot.sound"
+    - "Classical.choice"
+  main_results:
+    - declaration: "MeyerProblem.Palomar.shiftedSquareRootClassification"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Quot.sound"
+        - "Classical.choice"
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "MeyerProblem.Palomar.shiftedSquareRootDimensionFormula"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Quot.sound"
+        - "Classical.choice"
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+
+fidelity:
+  divergences: >-
+    The manuscript states 0 < theta < 1. Internal classifier proofs use theta >
+    0 but not theta < 1; the compared declarations retain the manuscript range.
+    The Palomar boundary represents a measure by positive and negative
+    polynomial-growth coefficient sequences and states the Fourier relation on
+    every Schwartz test function. The implementation proves equivalence with
+    the manuscript's locally finite tempered atomic-Radon formulation for
+    theta > 0. Support means containment, not equality. The endpoint theta = 0,
+    distinct support shifts, arbitrary locally finite carriers, and higher-level
+    analogues are outside scope. The optional valence appendix is formalized but
+    is not used by the compared principal proof.
+
+alignment:
+  namespace: "MeyerProblem.Palomar"
+  statements:
+    - source: "Manuscript Theorem 1.1: four Fourier sectors and explicit generators"
+      lean: "MeyerProblem.Palomar.shiftedSquareRootClassification"
+      module: "Solution.lean"
+      status: "proved"
+      note: >-
+        Direct coefficient/eigenmeasure statement with both inclusive
+        thresholds, unique scalar generators, and the two vanishing sectors.
+    - source: "Manuscript Theorem 1.1 and equation (6): full-space dimension law"
+      lean: "MeyerProblem.Palomar.shiftedSquareRootDimensionFormula"
+      module: "Solution.lean"
+      status: "proved"
+      note: >-
+        Includes all four sector dimensions, finite-dimensionality of the direct
+        admissible space, and its exact 2/1/0 dimension.
+    - source: "Manuscript definitions (1)-(5): tempered atomic Radon formulation"
+      lean: "MeyerProblem.Classification.temperedAtomicRadonClassification"
+      module: "MeyerProblem/Classification/Radon.lean"
+      status: "proved"
+      note: >-
+        The measure-facing wrapper is linearly equivalent to the coefficient
+        classifier and proves singleton-mass recovery, support containment, and
+        local finiteness.
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "OpenAI GPT-5.6 Pro"
+      framework: "Fable"
+      tool_setup: >-
+        Used by Jamie Martin during the initial mathematical discovery and in
+        preparing the initial AI-assisted verification software.
+      cost:
+        wall_time: "not recorded"
+        spend_usd: "not recorded"
+        hardware: "not recorded"
+      prompting_notes: "Historic prompts and detailed interaction logs are not retained."
+    - method: "agent"
+      models:
+        - "OpenAI Codex (GPT-5 family; exact model identifier not exposed)"
+        - "OpenAI GPT-5.6 Pro"
+      framework: "OpenAI Codex and ChatGPT GitHub tooling"
+      tool_setup: >-
+        Used for Lean proof engineering, the isolated Palomar Challenge/Solution
+        package, metadata and source-alignment review, and submission cleanup.
+        All resulting Lean declarations remain kernel-checked.
+      cost:
+        wall_time: "not recorded"
+        spend_usd: "not recorded"
+        hardware: "not recorded"
+      prompting_notes: >-
+        Detailed historic prompts, exact wall time, and model-service hardware
+        are not recorded.
+    - method: "other"
+      models: []
+      framework: "author verification"
+      tool_setup: >-
+        Li Shen reviewed, refined, and verified the mathematical result and the
+        initial verification software. Automation details for that review phase
+        were not recorded.
+      cost:
+        wall_time: "not recorded"
+        spend_usd: "not recorded"
+        hardware: "not recorded"
+      prompting_notes: >-
+        This entry records an author-verification phase without asserting either
+        the presence or absence of automation.
+  spend_usd: "not recorded"
+  notes: >-
+    The mathematical discovery, verification software, Lean development, and
+    Palomar packaging were AI-assisted as described above. Missing historical
+    costs, timings, prompts, and hardware are not inferred.
+
+review:
+  status: "author-verified"
+  reviewers:
+    - "Li Shen"
+  notes: >-
+    Li Shen reviewed, refined, and verified the mathematical result and the
+    initial verification software. This is author verification, not independent
+    external peer review. No Palomar editorial outcome is recorded here.
+
+acknowledgements: >-
+  The project builds on Lean, Mathlib, and Tau Ceti. Mathematical antecedents
+  are listed under sources and discussed in the manuscript and README.

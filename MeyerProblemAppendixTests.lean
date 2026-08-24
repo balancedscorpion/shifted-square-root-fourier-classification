@@ -1,0 +1,32 @@
+import MeyerProblemAppendix
+import MeyerProblem.Checks.AppendixAgreement
+import MeyerProblem.Checks.AppendixAreaNormalization
+import MeyerProblem.Checks.AppendixCuspBoundary
+import MeyerProblem.Checks.AppendixCuspOne
+import MeyerProblem.Checks.AppendixCompactifiedThetaDivisor
+import MeyerProblem.Checks.AppendixGlobalValence
+import MeyerProblem.Checks.AppendixGlobalDivisor
+import MeyerProblem.Checks.AppendixGreenValence
+import MeyerProblem.Checks.AppendixGreenStokesBridge
+import MeyerProblem.Checks.AppendixDistributionalLaplacian
+import MeyerProblem.Checks.AppendixProjectAxioms
+import MeyerProblem.Checks.AppendixProjectAxiomReport
+import MeyerProblem.Checks.AppendixProjectLint
+import MeyerProblem.Checks.AppendixThetaFundamentalDomain
+import MeyerProblem.Checks.AppendixThetaGeometry
+import MeyerProblem.Checks.AppendixThetaGroup
+import MeyerProblem.Checks.AppendixThetaOrbifold
+import MeyerProblem.Checks.AppendixThetaArgumentPrinciple
+import MeyerProblem.Checks.AppendixThetaBoundary
+import MeyerProblem.Checks.AppendixThetaWinding
+import MeyerProblem.Checks.AppendixThetaOrbitMass
+import MeyerProblem.Checks.AppendixThetaPVAssembly
+import MeyerProblem.Checks.AppendixThetaValenceFormula
+import MeyerProblem.Checks.AppendixValence
+
+/-!
+# MeyerProblem optional-appendix regression tests
+
+This test root verifies the independent theta-group appendix without adding it to the dependency
+graph of the principal theorem or its regression target.
+-/

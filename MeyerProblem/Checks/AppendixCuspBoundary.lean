@@ -1,0 +1,47 @@
+import MeyerProblem.Appendix.CuspBoundary
+import Mathlib.Util.AssertNoSorry
+
+/-!
+# Cusp-boundary regression checks
+
+These checks pin the two genuine leading-factor limits, their logarithmic remainders and boundary
+coefficients, and the exact theta-domain side pairings.
+-/
+
+namespace MeyerProblem.Checks.AppendixCuspBoundary
+
+open MeyerProblem.Appendix
+
+#check thetaRescaledFun_eq_infinityLeading_mul
+#check tendsto_thetaInfinityPeriodicPart_atImInfty
+#check thetaInfinityPeriodicPart_periodic
+#check analyticAt_cuspFunction_thetaInfinityPeriodicPart
+#check thetaInfinityAnalyticQExpansion_coeff
+#check thetaInfinityAnalyticQExpansion_order_eq
+#check tendsto_thetaInfinityLeadingNormalized
+#check tendsto_thetaCuspOneLeadingNormalized
+#check tendsto_thetaInfinityLogRemainder
+#check tendsto_thetaCuspOneLogRemainder
+#check thetaInfinityBoundaryContribution_eq_width_mul_slope
+#check thetaCuspOneBoundaryContribution_eq_width_mul_slope
+#check thetaVerticalSideLogPairing_cancel
+#check thetaUnitArcLogPairing_cancel
+
+assert_no_sorry MeyerProblem.Appendix.thetaRescaledFun_eq_infinityLeading_mul
+assert_no_sorry MeyerProblem.Appendix.tendsto_thetaInfinityPeriodicPart_atImInfty
+assert_no_sorry MeyerProblem.Appendix.thetaInfinityPeriodicPart_periodic
+assert_no_sorry MeyerProblem.Appendix.analyticAt_cuspFunction_thetaInfinityPeriodicPart
+assert_no_sorry MeyerProblem.Appendix.thetaInfinityAnalyticQExpansion_coeff
+assert_no_sorry MeyerProblem.Appendix.thetaInfinityAnalyticQExpansion_order_eq
+assert_no_sorry MeyerProblem.Appendix.tendsto_thetaInfinityLeadingNormalized
+assert_no_sorry MeyerProblem.Appendix.tendsto_thetaCuspOneLeadingNormalized
+assert_no_sorry MeyerProblem.Appendix.tendsto_thetaInfinityLogRemainder
+assert_no_sorry MeyerProblem.Appendix.tendsto_thetaCuspOneLogRemainder
+assert_no_sorry MeyerProblem.Appendix.thetaInfinityBoundaryContribution_eq_width_mul_slope
+assert_no_sorry MeyerProblem.Appendix.thetaCuspOneBoundaryContribution_eq_width_mul_slope
+assert_no_sorry MeyerProblem.Appendix.thetaVerticalSideLogPairing_cancel
+assert_no_sorry MeyerProblem.Appendix.thetaUnitArcLogPairing_cancel
+
+#lint-* only docBlame in MeyerProblem.Appendix
+
+end MeyerProblem.Checks.AppendixCuspBoundary

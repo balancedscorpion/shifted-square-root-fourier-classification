@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+project_root="$(git rev-parse --show-toplevel)"
+
+# The canonical check runs against the working tree.  Require it to be byte-for-byte the tree
+# represented by the index, so an unstaged fix or an untracked imported module cannot make a
+# broken staged commit appear to pass.
+if ! git -C "$project_root" diff --quiet --; then
+  echo "Pre-commit verification requires no unstaged tracked changes." >&2
+  echo "Stage them, revert them, or commit them separately before retrying." >&2
+  exit 1
+fi
+
+if [[ -n "$(git -C "$project_root" ls-files --others --exclude-standard)" ]]; then
+  echo "Pre-commit verification requires no untracked, non-ignored files." >&2
+  echo "Stage, ignore, or remove them before retrying." >&2
+  exit 1
+fi
+
+ignored_untracked="$(git -C "$project_root" ls-files --others --ignored --exclude-standard |
+  sed '/^\.lake\//d')"
+if [[ -n "$ignored_untracked" ]]; then
+  echo "Pre-commit verification found ignored files outside the generated .lake tree:" >&2
+  printf '%s\n' "$ignored_untracked" >&2
+  echo "Stage or remove them before retrying; a global ignore must not hide project input." >&2
+  exit 1
+fi
+
+exec "$project_root/scripts/check.sh"
